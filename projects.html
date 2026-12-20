@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Projects | Minalebet</title>
+    <link rel="icon" href="logo.jpg" type="image/jpeg">
+    <meta name="description"
+          content="Explore Minalebet's web development, graphic design, and creative projects.">
+
+    <link rel="stylesheet" href="style.css?v=theme-toggle-2">
+    <script src="script.js?v=theme-toggle-1" defer></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo" aria-label="Minalebet home"><img src="logo.jpg" class="brand-logo" alt="Minalebet logo"></a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme">Dark mode</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Projects introduction -->
+        <section class="projects-hero">
+            <div class="container">
+                <p class="eyebrow">MY CREATIVE WORK</p>
+                <h1>Ideas turned into <span>projects.</span></h1>
+                <p>
+                    A collection of practice projects and creative
+                    concepts from my journey in technology and design.
+                </p>
+            </div>
+        </section>
+
+        <!-- Project portfolio -->
+        <section class="container projects-section">
+
+            <!-- Category filters -->
+            <div class="project-filters"
+                 role="group"
+                 aria-label="Filter projects by category">
+
+                <button class="filter-btn active"
+                        data-filter="all"
+                        aria-pressed="true">
+                    All Projects
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="web"
+                        aria-pressed="false">
+                    Web Development
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="design"
+                        aria-pressed="false">
+                    Graphic Design
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="social"
+                        aria-pressed="false">
+                    Social Media
+                </button>
+            </div>
+
+            <!-- Project cards -->
+            <div class="projects-grid" id="projectsGrid">
+
+                <!-- Project 1 -->
+                <article class="project-card" data-category="web">
+                    <div class="project-preview preview-portfolio">
+                        <span class="preview-label">WEB PROJECT</span>
+                        <div class="preview-window">
+                            <div class="window-dots">● ● ●</div>
+                            <div class="mini-logo">M.</div>
+                            <div class="mini-line"></div>
+                            <div class="mini-line short"></div>
+                            <div class="mini-button"></div>
+                        </div>
+                    </div>
+
+                    <div class="project-info">
+                        <p class="project-category">WEB DEVELOPMENT</p>
+                        <h2>Personal Portfolio</h2>
+                        <p>
+                            A responsive personal website designed
+                            to introduce my skills, services, and work.
+                        </p>
+
+                        <div class="technology-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Frameworks...</span>
+                        </div>
+
+                        <a href="index.html" class="service-link">
+                            View live project →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" data-category="web">
+                    <div class="project-preview preview-academy">
+                        <span class="preview-label">WEB CONCEPT</span>
+                        <div class="academy-preview">
+                            <span class="academy-symbol">&lt;/&gt;</span>
+                            <h3>LEARN. BUILD. GROW.</h3>
+                            <p>Student Support Academy</p>
+                            <div class="academy-lines"></div>
+                        </div>
+                    </div>
+
+                    <div class="project-info">
+                        <p class="project-category">WEB DEVELOPMENT</p>
+                        <h2>Learning Academy</h2>
+                        <p>
+                            An educational website concept for
+                            students learning programming and technology.
+                        </p>
+
+                        <div class="technology-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>UI Design</span>
+                        </div>
+
+                        <a href="contact.html" class="service-link">
+                            Discuss this concept →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" data-category="design">
+                    <div class="project-preview preview-brand">
+                        <span class="preview-label">BRAND CONCEPT</span>
+                        <div class="brand-art">
+                            <span class="brand-star">✳</span>
+                            <h3>YOUR BRAND</h3>
+                            <p>Ideas with identity.</p>
+                        </div>
+                    </div>
+
+                    <div class="project-info">
+                        <p class="project-category">GRAPHIC DESIGN</p>
+                        <h2>Brand Identity Concept</h2>
+                        <p>
+                            A sample visual identity exploring
+                            typography, colors, and brand presentation.
+                        </p>
+
+                        <div class="technology-tags">
+                            <span>Branding</span>
+                            <span>Typography</span>
+                        </div>
+
+                        <a href="contact.html" class="service-link">
+                            Discuss a design →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card" data-category="design">
+                    <div class="project-preview preview-poster">
+                        <span class="preview-label">POSTER CONCEPT</span>
+                        <div class="poster-art">
+                            <p class="poster-top">CREATE YOUR FUTURE</p>
+                            <h3>THINK.<br>DESIGN.<br>CREATE.</h3>
+                            <p class="poster-bottom">
+                                TURN IDEAS INTO REALITY
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="project-info">
+                        <p class="project-category">GRAPHIC DESIGN</p>
+                        <h2>Creative Poster</h2>
+                        <p>
+                            A poster concept combining strong
+                            typography and a simple visual hierarchy.
+                        </p>
+
+                        <div class="technology-tags">
+                            <span>Layout</span>
+                            <span>Typography</span>
+                        </div>
+
+                        <a href="contact.html" class="service-link">
+                            Discuss a design →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card" data-category="social">
+                    <div class="project-preview preview-social">
+                        <span class="preview-label">CONTENT CONCEPT</span>
+                        <div class="social-art">
+                            <span class="social-symbol">✦</span>
+                            <h3>CREATE<br>AND INSPIRE.</h3>
+                            <p>Ideas worth sharing.</p>
+                        </div>
+                    </div>
+
+                    <div class="project-info">
+                        <p class="project-category">SOCIAL MEDIA</p>
+                        <h2>Social Content Concept</h2>
+                        <p>
+                            A sample social media creative designed
+                            to communicate a message clearly.
+                        </p>
+
+                        <div class="technology-tags">
+                            <span>Content</span>
+                            <span>Visual Design</span>
+                        </div>
+
+                        <a href="contact.html" class="service-link">
+                            Discuss content →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 6 -->
+                <article class="project-card" data-category="web">
+                    <div class="project-preview preview-student">
+                        <span class="preview-label">WEB APPLICATION</span>
+                        <div class="student-ui">
+                            <div class="student-sidebar"></div>
+                            <div class="student-content">
+                                <div class="student-line"></div>
+                                <div class="student-boxes">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <div class="student-table"></div>
+                                <div class="student-table"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-info">
+                        <p class="project-category">WEB DEVELOPMENT</p>
+                        <h2>Student Dashboard</h2>
+                        <p>
+                            A dashboard concept for organizing student
+                            information and learning activities.
+                        </p>
+
+                        <div class="technology-tags">
+                            <span>JavaScript</span>
+                            <span>CSS</span>
+                            <SPan>HTML</SPan>
+                        </div>
+
+                        <a href="contact.html" class="service-link">
+                            Discuss this concept →
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="no-projects" id="noProjects" hidden>
+                No projects in this category yet.
+            </p>
+
+        </section>
+
+        <!-- Final invitation -->
+        <section class="cta-section container">
+            <div>
+                <p class="eyebrow">HAVE A PROJECT?</p>
+                <h2>Let's build something meaningful.</h2>
+                <p>
+                    I'm always interested in learning and exploring
+                    new creative ideas.
+                </p>
+            </div>
+
+            <a href="contact.html" class="btn btn-primary">
+                Contact Me →
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="index.html" class="logo" aria-label="Minalebet home"><img src="logo.jpg" class="brand-logo" alt="Minalebet logo"></a>
+            <p>Designed and built with care by Minalebet.</p>
+            <nav class="footer-links" aria-label="Social media and contact links">
+                <a class="btn btn-outline footer-social-button" href="https://facebook.com/minalebet.melkamusekri" target="_blank" rel="noopener noreferrer">Facebook: minalebet.melkamusekri</a>
+                <a class="btn btn-outline footer-social-button" href="https://linkedin.com/in/minalebet-melkamu" target="_blank" rel="noopener noreferrer">LinkedIn: minalebet-melkamu</a>
+                <a class="btn btn-outline footer-social-button" href="https://t.me/solidman9" target="_blank" rel="noopener noreferrer">Telegram: solidman9</a>
+                <a href="tel:0945901633">Call: 0945901633</a>
+                <a href="sms:0945901633">Text: 0945901633</a>
+            </nav>
+            <p>
+                © <span id="year"></span> Minalebet.
+                All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
